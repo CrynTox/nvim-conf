@@ -4,8 +4,7 @@ return {
     "nvim-treesitter/nvim-treesitter",
     branch = "main",
   },
-  ---@module 'treesitter-modules'
-  ---@type ts.mod.UserConfig
+  build = "TSUpdate",
   opts = {
     auto_install = true,
     highlight = { enable = true },
